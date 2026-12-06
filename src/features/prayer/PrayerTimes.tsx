@@ -12,6 +12,7 @@ import {
   setAlarmEnabled,
 } from './adhan-alarms'
 import { isPremiumActive } from '../premium/premium-entitlement'
+import HijriCalendar from './HijriCalendar'
 import type {
   CalculationMethodName,
   PrayerLocation,
@@ -298,6 +299,8 @@ export default function PrayerTimes({ onBack, onOpenPremium }: PrayerTimesProps)
               ))}
             </div>
           </section>
+
+          <HijriCalendar />
 
           <section className="card prayer-settings-card">
             <span className="eyebrow">CALCULATION METHOD</span>
