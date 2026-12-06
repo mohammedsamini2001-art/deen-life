@@ -3766,3 +3766,68 @@ button.secondary:active {
     font-size: 0.67rem;
   }
 }
+
+
+/* Support invitation and public information links */
+.sadaqah-card {
+  margin-top: 24px;
+  border-color: var(--border-strong);
+  background:
+    linear-gradient(145deg, rgba(20, 48, 37, 0.96), rgba(11, 27, 21, 0.98));
+}
+
+.sadaqah-card h3 {
+  margin: 8px 0 12px;
+  color: var(--gold-300);
+}
+
+.sadaqah-card p {
+  max-width: 680px;
+  line-height: 1.7;
+}
+
+.sadaqah-free-note {
+  color: var(--emerald-100);
+  font-size: 0.9rem;
+}
+
+.sadaqah-pricing {
+  margin: 18px 0 12px;
+  color: var(--gold-300);
+  font-weight: 800;
+}
+
+.sadaqah-button {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 18px;
+  border: 1px solid rgba(240, 213, 138, 0.35);
+  border-radius: 14px;
+  background: var(--emerald-700);
+  color: var(--text-primary);
+  font-weight: 800;
+}
+
+.sadaqah-button:hover {
+  background: var(--emerald-600);
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  margin: 28px 0 18px;
+  padding: 18px 12px;
+  border-top: 1px solid var(--border);
+}
+
+.site-footer a {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--gold-300);
+}

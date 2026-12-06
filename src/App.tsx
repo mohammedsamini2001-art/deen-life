@@ -307,6 +307,27 @@ function Home({ onNavigate, dailyMessage }: { onNavigate: (page: Page) => void; 
         </div>
       </section>
 
+      <section className="sadaqah-card card" aria-labelledby="sadaqah-title">
+        <span className="eyebrow">SUPPORT DEEN LIFE</span>
+        <h3 id="sadaqah-title">Be Part of a Lasting Good</h3>
+        <p>
+          Support DEEN LIFE and help us maintain, improve and expand beneficial
+          Islamic knowledge, Qur’an learning, prayer tools and reminders.
+        </p>
+        <p>
+          With sincere intention, supporting beneficial knowledge may be an
+          opportunity for ongoing reward, by Allah’s permission. Acceptance
+          and reward are with Allah. May Allah accept your contribution. Ameen.
+        </p>
+        <p className="sadaqah-free-note">
+          Essential Qur’an and worship features remain accessible for free.
+        </p>
+        <div className="sadaqah-pricing">KES 100 monthly · KES 650 yearly</div>
+        <button className="sadaqah-button" onClick={() => onNavigate('premium')}>
+          Subscribe to DEEN LIFE Premium →
+        </button>
+      </section>
+
       <section className="journey-card card">
         <span className="eyebrow">YOUR DEEN LIFE</span>
         <h3>A companion that grows with you.</h3>
@@ -315,6 +336,11 @@ function Home({ onNavigate, dailyMessage }: { onNavigate: (page: Page) => void; 
           Explore Islamic Knowledge →
         </button>
       </section>
+      <footer className="site-footer" aria-label="Site information">
+        <a href="/about.html">About</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="/contact.html">Contact</a>
+      </footer>
     </div>
   )
 }
